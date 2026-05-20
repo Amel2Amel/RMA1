@@ -1,0 +1,527 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context=".MainActivity">
+
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+        <RelativeLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content" >
+
+            <TextView
+                android:layout_width="wrap_content"
+
+                android:layout_height="wrap_content"
+                android:layout_centerHorizontal="true"
+                android:layout_marginTop="50sp"
+                android:text="Podesite Superfating level"
+                android:textSize="24sp" />
+
+            <Button
+                android:id="@+id/button"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_centerHorizontal="true"
+                android:layout_marginTop="150sp"
+                android:text="Select" />
+
+            <Spinner
+                android:id="@+id/spinner"
+                android:layout_width="224dp"
+
+                android:layout_height="wrap_content"
+                android:layout_centerHorizontal="true"
+                android:layout_marginTop="100sp"
+                tools:listheader="Naslov"
+                tools:listitem="@android:layout/select_dialog_multichoice" />
+
+            <TextView
+                android:id="@+id/textView"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="20sp"
+                android:layout_marginTop="200sp"
+                android:text="sample text"
+                android:textSize="24sp" />
+
+            <EditText
+                android:id="@+id/Vrijednost1"
+                android:layout_width="70sp"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="20sp"
+                android:layout_marginTop="250sp"
+                android:ems="10"
+                android:inputType="numberDecimal"
+                android:text="0" />
+
+            <TextView
+                android:id="@+id/Naziv1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="85sp"
+                android:layout_marginTop="260sp"
+                android:text="Argan Oil"
+                android:textSize="15sp" />
+
+            <EditText
+                android:id="@+id/Vrijednost2"
+                android:layout_width="70sp"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="20sp"
+                android:layout_marginTop="300sp"
+                android:ems="10"
+                android:inputType="numberDecimal"
+                android:text="0" />
+
+            <TextView
+                android:id="@+id/Naziv2"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="85sp"
+                android:layout_marginTop="310sp"
+                android:text="Neem Oil"
+                android:textSize="15sp" />
+
+            <EditText
+                android:id="@+id/Vrijednost3"
+                android:layout_width="70sp"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="20sp"
+                android:layout_marginTop="350sp"
+                android:ems="10"
+                android:inputType="numberDecimal"
+                android:text="0" />
+
+            <TextView
+                android:id="@+id/Naziv3"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="85sp"
+                android:layout_marginTop="360sp"
+                android:text="Caster Oil"
+                android:textSize="15sp" />
+
+            <EditText
+                android:id="@+id/Vrijednost4"
+                android:layout_width="70sp"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="20sp"
+                android:layout_marginTop="400sp"
+                android:ems="10"
+                android:inputType="numberDecimal"
+                android:text="0" />
+
+            <TextView
+                android:id="@+id/Naziv4"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="85sp"
+                android:layout_marginTop="410sp"
+                android:text="Coconut Oil"
+                android:textSize="15sp" />
+
+            <EditText
+                android:id="@+id/Vrijednost5"
+                android:layout_width="70sp"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="20sp"
+                android:layout_marginTop="450sp"
+                android:ems="10"
+                android:inputType="numberDecimal"
+                android:text="0" />
+
+            <TextView
+                android:id="@+id/Naziv5"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="85sp"
+                android:layout_marginTop="460sp"
+                android:text="Coffe Butter"
+                android:textSize="15sp" />
+
+            <EditText
+                android:id="@+id/Vrijednost6"
+                android:layout_width="70sp"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="20sp"
+                android:layout_marginTop="500sp"
+                android:ems="10"
+                android:inputType="numberDecimal"
+                android:text="0" />
+
+            <TextView
+                android:id="@+id/Naziv6"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="85sp"
+                android:layout_marginTop="510sp"
+                android:text="Lavander Butter"
+                android:textSize="15sp" />
+
+            <EditText
+                android:id="@+id/Vrijednost7"
+                android:layout_width="70sp"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="20sp"
+                android:layout_marginTop="550sp"
+                android:ems="10"
+                android:inputType="numberDecimal"
+                android:text="0" />
+
+            <TextView
+                android:id="@+id/Naziv7"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="85sp"
+                android:layout_marginTop="560sp"
+                android:text="Yellow beeswax"
+                android:textSize="15sp" />
+
+            <EditText
+                android:id="@+id/Vrijednost2_1"
+                android:layout_width="70sp"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="220sp"
+                android:layout_marginTop="250sp"
+                android:ems="10"
+                android:inputType="numberDecimal"
+                android:text="0" />
+
+            <TextView
+                android:id="@+id/Naziv2_1"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="300sp"
+                android:layout_marginTop="260sp"
+                android:text="Avocado Oil"
+                android:textSize="15sp" />
+
+            <EditText
+                android:id="@+id/Vrijednost2_2"
+                android:layout_width="70sp"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="220sp"
+                android:layout_marginTop="350sp"
+                android:ems="10"
+                android:inputType="numberDecimal"
+                android:text="0" />
+
+            <TextView
+                android:id="@+id/Naziv2_2"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="300sp"
+                android:layout_marginTop="360sp"
+                android:text="Olive Oil"
+                android:textSize="15sp" />
+
+            <EditText
+                android:id="@+id/Vrijednost2_3"
+                android:layout_width="70sp"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="220sp"
+                android:layout_marginTop="300sp"
+                android:ems="10"
+                android:inputType="numberDecimal"
+                android:text="0" />
+
+            <TextView
+                android:id="@+id/Naziv2_3"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="300sp"
+                android:layout_marginTop="310sp"
+                android:text="Shea butter"
+                android:textSize="15sp" />
+
+            <EditText
+                android:id="@+id/Vrijednost2_4"
+                android:layout_width="70sp"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="220sp"
+                android:layout_marginTop="400sp"
+                android:ems="10"
+                android:inputType="numberDecimal"
+                android:text="0" />
+
+            <TextView
+                android:id="@+id/Naziv2_4"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="300sp"
+                android:layout_marginTop="410sp"
+                android:text="Palm Oil"
+                android:textSize="15sp" />
+
+            <EditText
+                android:id="@+id/Vrijednost2_5"
+                android:layout_width="70sp"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="220sp"
+                android:layout_marginTop="450sp"
+                android:ems="10"
+                android:inputType="numberDecimal"
+                android:text="0" />
+
+            <TextView
+                android:id="@+id/Naziv2_5"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="300sp"
+                android:layout_marginTop="460sp"
+                android:text="Shea Oil"
+                android:textSize="15sp" />
+
+            <EditText
+                android:id="@+id/Vrijednost2_6"
+                android:layout_width="70sp"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="220sp"
+                android:layout_marginTop="500sp"
+                android:ems="10"
+                android:inputType="numberDecimal"
+                android:text="0" />
+
+            <TextView
+                android:id="@+id/Naziv2_6"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="300sp"
+                android:layout_marginTop="510sp"
+                android:text="Sunflower Oil"
+                android:textSize="15sp" />
+
+            <EditText
+                android:id="@+id/Vrijednost2_7"
+                android:layout_width="70sp"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="220sp"
+                android:layout_marginTop="550sp"
+                android:ems="10"
+                android:inputType="numberDecimal"
+                android:text="0" />
+
+            <TextView
+                android:id="@+id/Naziv2_7"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="300sp"
+                android:layout_marginTop="560sp"
+                android:text="Sweet Almond Oil"
+                android:textSize="15sp" />
+
+            <Button
+                android:id="@+id/Next"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_centerHorizontal="true"
+                android:layout_marginTop="650sp"
+                android:text="Next" />
+
+            <TextView
+                android:id="@+id/IspisFateninga"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="20sp"
+                android:layout_marginTop="760sp"
+                android:text="Super Fatterning level : "
+                android:textSize="15sp" />
+
+            <TextView
+                android:id="@+id/IspisSastojaka"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginLeft="20sp"
+                android:layout_marginTop="810sp"
+                android:text="Koristili ste:"
+                android:textSize="15sp" />
+
+            <TextView
+                android:id="@+id/Resoult"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_centerHorizontal="true"
+                android:layout_marginLeft="20sp"
+                android:layout_marginTop="910sp"
+                android:text="RESULT"
+                android:textAlignment="center"
+                android:textSize="24sp"
+                android:textStyle="bold" />
+
+            <TextView
+                android:id="@+id/ispis3"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_centerHorizontal="true"
+                android:layout_marginLeft="20sp"
+                android:layout_marginTop="950sp"
+                android:text="A Solid soap, mesured in Grams with superfat of : "
+                android:textSize="15sp" />
+
+            <RelativeLayout
+                android:layout_width="match_parent"
+                android:layout_height="match_parent"
+                android:layout_marginHorizontal="40sp"
+                android:layout_marginTop="1000sp"
+                android:background="@android:color/holo_blue_light">
+
+                <TextView
+                    android:id="@+id/ResHeder1_1"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_centerHorizontal="false"
+                    android:layout_marginLeft="20sp"
+                    android:layout_marginTop="10sp"
+                    android:text="LYE and LIQUID"
+                    android:textSize="15sp" />
+
+                <TextView
+                    android:id="@+id/ResHeder1"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_centerHorizontal="false"
+                    android:layout_marginLeft="200sp"
+                    android:layout_marginTop="10sp"
+                    android:text="AMOUNT"
+                    android:textSize="13sp" />
+
+                <TextView
+                    android:id="@+id/ResHeder1_2"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_centerHorizontal="false"
+                    android:layout_marginLeft="20sp"
+                    android:layout_marginTop="50sp"
+                    android:text="LYE (NaOH)"
+                    android:textSize="15sp" />
+
+                <TextView
+                    android:id="@+id/ResHeder2_2"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_centerHorizontal="false"
+                    android:layout_marginLeft="200sp"
+                    android:layout_marginTop="50sp"
+                    android:text=": xx g"
+                    android:textSize="15sp" />
+
+                <TextView
+                    android:id="@+id/ResHeder1_3"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_centerHorizontal="false"
+                    android:layout_marginLeft="20sp"
+                    android:layout_marginTop="90sp"
+                    android:text="Water (H20):"
+                    android:textSize="15sp" />
+
+                <TextView
+                    android:id="@+id/ResHeder2_3"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_centerHorizontal="false"
+                    android:layout_marginLeft="200sp"
+                    android:layout_marginTop="90sp"
+                    android:text=": xx g"
+                    android:textSize="15sp" />
+
+                <TextView
+                    android:id="@+id/ResHeder1_4"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_centerHorizontal="false"
+                    android:layout_marginLeft="20sp"
+                    android:layout_marginTop="130sp"
+                    android:text="Total:"
+                    android:textSize="15sp" />
+
+                <TextView
+                    android:id="@+id/ResHeder2_4"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_centerHorizontal="false"
+                    android:layout_marginLeft="200sp"
+
+                    android:layout_marginTop="130sp"
+                    android:text=": xx g"
+                    android:textSize="15sp" />
+
+                <TextView
+                    android:id="@+id/ResHeder1_5"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_centerHorizontal="false"
+                    android:layout_marginLeft="20sp"
+                    android:layout_marginTop="170sp"
+                    android:text="FATS AND OILS"
+                    android:textSize="15sp" />
+
+                <TextView
+                    android:id="@+id/ResHeder2_5"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_centerHorizontal="false"
+                    android:layout_marginLeft="200sp"
+
+                    android:layout_marginTop="170sp"
+                    android:text="AMOUNT"
+                    android:textSize="15sp" />
+
+                <TextView
+                    android:id="@+id/ResHeder1_5"
+                    android:layout_width="88dp"
+                    android:layout_height="wrap_content"
+                    android:layout_centerHorizontal="false"
+                    android:layout_marginLeft="20sp"
+                    android:layout_marginTop="210sp"
+                    android:text=""
+                    android:textAlignment="textStart"
+                    android:textSize="15sp" />
+
+                <TextView
+                    android:id="@+id/ResHeder2_5"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_centerHorizontal="false"
+                    android:layout_marginLeft="200sp"
+
+                    android:layout_marginTop="210sp"
+                    android:text=""
+                    android:textSize="15sp" />
+
+                <TextView
+                    android:id="@+id/ResHeder3"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_centerHorizontal="false"
+                    android:layout_marginLeft="280sp"
+                    android:layout_marginTop="170sp"
+                    android:text="Percent%"
+                    android:textSize="13sp" />
+
+                <TextView
+                    android:id="@+id/Percentage4"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_centerHorizontal="false"
+                    android:layout_marginLeft="260sp"
+                    android:layout_marginTop="210sp"
+                    android:text=""
+                    android:textSize="15sp" />
+
+            </RelativeLayout>
+
+
+        </RelativeLayout>
+    </ScrollView>
+
+
+</RelativeLayout>
